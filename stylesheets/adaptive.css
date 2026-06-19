@@ -1,0 +1,243 @@
+@media (max-width: 1100px) {
+  .site-header,
+  .section {
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .main-menu {
+    width: min(620px, 100%);
+  }
+
+  .hero__content {
+    left: 40px;
+    width: min(660px, calc(100% - 80px));
+  }
+
+  h1 {
+    font-size: 52px;
+  }
+
+  h2 {
+    font-size: 46px;
+  }
+
+  .events-preview__grid {
+    gap: 56px;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  .site-header,
+  .section {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+
+  .about-preview {
+    padding-top: 78px;
+    padding-bottom: 88px;
+  }
+
+  .events-preview {
+    padding-top: 52px;
+    padding-bottom: 64px;
+  }
+
+  .collection {
+    padding-top: 64px;
+    padding-bottom: 54px;
+  }
+
+  .book-section {
+    padding-top: 62px;
+    padding-bottom: 58px;
+  }
+
+  .subscription {
+    padding-top: 64px;
+    padding-bottom: 86px;
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  h2 {
+    font-size: 42px;
+  }
+
+  .events-preview__grid {
+    grid-template-columns: minmax(280px, 1fr) 390px;
+    gap: 36px;
+  }
+
+  .events-preview__intro h2 {
+    margin-bottom: 36px;
+  }
+
+  .event-item {
+    justify-self: end;
+    width: 390px;
+    max-width: 100%;
+    padding: 30px 32px;
+  }
+
+  .event-item::before {
+    margin-left: -50px;
+  }
+
+  .toy-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .toy-card {
+    min-height: 500px;
+    padding: 24px;
+  }
+
+  .toy-card__image {
+    height: 260px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  .site-header {
+    position: absolute;
+    grid-template-columns: 1fr 42px;
+    padding: 24px 20px 0;
+  }
+
+  .logo {
+    font-size: 23px;
+  }
+
+  .main-menu,
+  .cart-link {
+    display: none;
+  }
+
+  .menu-button {
+    display: block;
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .mobile-menu {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    left: 20px;
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    padding: 14px;
+    background-color: var(--color-paper);
+    border: 1px solid var(--color-line);
+    border-radius: 10px;
+    box-shadow: 0 18px 44px rgba(66, 42, 24, 0.12);
+  }
+
+  .mobile-menu.is-open {
+    display: flex;
+  }
+
+  .main-menu__link {
+    padding: 13px 8px;
+    font-size: 16px;
+  }
+
+  .hero {
+    height: auto;
+    min-height: 0;
+    padding: 132px 20px 38px;
+    background-size: auto 520px;
+    background-position: 62% top;
+  }
+
+  .hero__content {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  h2 {
+    font-size: 36px;
+  }
+
+  h3 {
+    font-size: 28px;
+  }
+
+  .hero__button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .section {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .about-preview,
+  .events-preview,
+  .collection,
+  .book-section,
+  .subscription {
+    padding-top: 36px;
+    padding-bottom: 36px;
+  }
+
+  .events-preview,
+  .book-section {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+
+  .subscription {
+    padding-top: 34px;
+    padding-bottom: 34px;
+  }
+
+  .about-preview__grid,
+  .book-section__grid,
+  .subscription__grid,
+  .events-preview__grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .event-item::before {
+    display: none;
+  }
+
+  .toy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .toy-card {
+    min-height: auto;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .contacts {
+    margin-left: 0;
+    padding-left: 24px;
+  }
+}

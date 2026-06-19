@@ -1,0 +1,49 @@
+@font-face {
+  font-family: "Prata";
+  src: url("../fonts/Prata/Prata-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Manrope";
+  src: url("../fonts/Manrope/Manrope-VariableFont_wght.ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Unbounded";
+  src: url("../fonts/Unbounded/Unbounded-VariableFont_wght.ttf") format("truetype");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src: url("../fonts/Nunito/Nunito-VariableFont_wght.ttf") format("truetype");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-text: "Manrope", Arial, Helvetica, sans-serif;
+  --font-title: "Prata", Georgia, "Times New Roman", serif;
+  --font-accent: "Unbounded", "Manrope", Arial, Helvetica, sans-serif;
+  --font-soft: "Nunito", "Manrope", Arial, Helvetica, sans-serif;
+  --color-bg: #f2e9df;
+  --color-paper: #fffdf8;
+  --color-soft: #efe4d7;
+  --color-text: #6a645e;
+  --color-heading: #6f6a65;
+  --color-muted: #766f68;
+  --color-accent: #d5794f;
+  --color-accent-dark: #b75f3a;
+  --color-green: #5f6f4d;
+  --color-line: #dfcdc0;
+  --shadow-soft: 0 18px 44px rgba(66, 42, 24, 0.12);
+}
