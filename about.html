@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>О мастерской - Ладица</title>
+    <meta
+      name="description"
+      content="Ладица - семейная мастерская деревянной игрушки, где дерево учится играть и становится героем детских историй."
+    />
+    <link
+      rel="icon"
+      href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="%23f6efe6"/><path d="M8 23V8h4v11h8v4H8z" fill="%23d5794f"/></svg>'
+    />
+    <link rel="stylesheet" href="./stylesheets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="./index.html" aria-label="Ладица, на главную">ЛАДИЦА</a>
+
+      <nav class="main-menu" aria-label="Основная навигация">
+        <a class="main-menu__link" href="./shop.html">Ларец</a>
+        <a class="main-menu__link" href="./events.html">События</a>
+        <a class="main-menu__link is-active" href="./about.html">О мастерской</a>
+        <a class="main-menu__link" href="./index.html#book">Книга</a>
+      </nav>
+
+      <a class="cart-link" href="./shop.html" aria-label="Перейти в корзину">
+        <svg width="31" height="36" viewBox="0 0 31 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M9.2 8.6C9.2 4.7 11.7 2 15.4 2C19.1 2 21.6 4.7 21.6 8.6" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
+          <path d="M3.4 11.4H27.5L25.7 32.5H5.2L3.4 11.4Z" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" />
+          <path d="M11.5 16.8V27.3M19.3 16.8V27.3" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="mobile-menu" aria-label="Мобильная навигация">
+        <a class="main-menu__link" href="./index.html">Главная</a>
+        <a class="main-menu__link" href="./shop.html">Ларец</a>
+        <a class="main-menu__link" href="./events.html">События</a>
+        <a class="main-menu__link is-active" href="./about.html">О мастерской</a>
+        <a class="main-menu__link" href="./index.html#book">Книга</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero section" aria-labelledby="about-title">
+        <div class="section__inner page-hero__grid">
+          <div class="page-hero__content page-hero__content--wide">
+            <h1 id="about-title">Мастерская, где дерево учится играть</h1>
+            <p class="page-hero__lead">
+              ЛАДИЦА - семейная мастерская деревянной игрушки.
+              Мы создаём персонажей вручную из натурального дерева,
+              сохраняя тепло материала и оставляя место для детского
+              воображения.
+            </p>
+            <p class="page-hero__lead">
+              Мы верим, что игрушка может быть больше, чем просто предмет
+              для игры. Она помогает ребёнку исследовать мир, развивать
+              воображение и находить собственные истории.
+            </p>
+          </div>
+
+          <figure class="page-hero__image">
+            <img src="./images/picture_2_block_about.png" alt="Деревянные игрушки в мастерской" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section page-note-section" aria-label="Идея мастерской">
+        <div class="section__inner">
+          <div class="note-panel note-panel--large">
+            <span class="note-panel__mark" aria-hidden="true">*</span>
+            <p>
+              Мы не делаем игрушки, которые все говорят за ребенка.<br />
+              Мы создаем простые формы, которые можно продолжать в игре.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="principles section" aria-labelledby="principles-title">
+        <div class="section__inner">
+          <h2 id="principles-title">Принципы нашей мастерской</h2>
+
+          <div class="principles__grid">
+            <article class="principle-card">
+              <img src="./images/tree animation icon.svg" alt="" aria-hidden="true" />
+              <div>
+                <h3>Дерево</h3>
+                <p>Натуральная фактура и тепло живого материала</p>
+              </div>
+            </article>
+
+            <article class="principle-card">
+              <img src="./images/icon shape animation.svg" alt="" aria-hidden="true" />
+              <div>
+                <h3>Форма</h3>
+                <p>Округлая пластика, приятная для руки ребенка</p>
+              </div>
+            </article>
+
+            <article class="principle-card">
+              <img src="./images/icon movement animation.svg" alt="" aria-hidden="true" />
+              <div>
+                <h3>Движение</h3>
+                <p>Колёсики, качание, простая механика для развития и игры</p>
+              </div>
+            </article>
+
+            <article class="principle-card">
+              <img src="./images/icon history animation.svg" alt="" aria-hidden="true" />
+              <div>
+                <h3>История</h3>
+                <p>Игрушка не задаёт сюжет, а помогает его придумать</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="subscription section" aria-labelledby="subscription-title">
+        <div class="section__inner subscription__grid">
+          <div>
+            <h2 id="subscription-title">Присоединяйтесь к нашей мастерской</h2>
+            <form class="subscription-form" action="#" method="post">
+              <label class="visually-hidden" for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="Ваш e - mail" required />
+              <button class="button button--primary subscription-form__button" type="submit" aria-label="Подписаться">
+                &rarr;
+              </button>
+            </form>
+          </div>
+
+          <div class="contacts">
+            <p class="contacts__logo">ЛАДИЦА</p>
+            <a class="contacts__demo-link" href="./404.html">Контакты</a>
+            <a href="mailto:hello@laditsa.ru">hello@laditsa.ru</a>
+            <a href="tel:+7916234567">+7 916 23-45-67</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./javascript/main.js"></script>
+  </body>
+</html>

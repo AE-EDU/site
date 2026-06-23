@@ -1,4 +1,5 @@
 @media (max-width: 1100px) {
+
   .site-header,
   .section {
     padding-right: 40px;
@@ -25,9 +26,37 @@
   .events-preview__grid {
     gap: 56px;
   }
+
+  .page-hero__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 1fr);
+    gap: 56px;
+  }
+
+  .principles__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .event-feature {
+    grid-template-columns: minmax(0, 1fr) 390px;
+    gap: 36px;
+  }
+
+  .not-found-hero__toy {
+    right: 70px;
+    width: 240px;
+  }
+
+  .not-found-hero__code {
+    font-size: 170px;
+  }
+
+  .not-found-hero h1 {
+    font-size: 56px;
+  }
 }
 
 @media (max-width: 1024px) and (min-width: 769px) {
+
   .site-header,
   .section {
     padding-right: 32px;
@@ -84,7 +113,7 @@
   }
 
   .event-item::before {
-    margin-left: -50px;
+    left: -50px;
   }
 
   .toy-grid {
@@ -97,8 +126,72 @@
     padding: 24px;
   }
 
+  .toy-card.toy-card--tablet-only {
+    display: flex;
+  }
+
   .toy-card__image {
     height: 260px;
+  }
+
+  .page-hero {
+    padding-top: 162px;
+    padding-bottom: 64px;
+  }
+
+  .page-note-section,
+  .event-feature-section,
+  .posters,
+  .interactive-lab {
+    padding-bottom: 72px;
+  }
+
+  .note-panel {
+    min-height: 184px;
+  }
+
+  .note-panel p {
+    font-size: 22px;
+  }
+
+  .collection--page {
+    padding-bottom: 82px;
+  }
+
+  .principles {
+    padding-top: 0;
+    padding-bottom: 82px;
+  }
+
+  .principle-card {
+    min-height: 136px;
+  }
+
+  .event-feature {
+    padding: 38px 34px;
+  }
+
+  .event-feature h2 {
+    margin-bottom: 34px;
+    font-size: 34px;
+  }
+
+  .poster-grid {
+    gap: 24px;
+  }
+
+  .lab-grid {
+    gap: 20px;
+  }
+
+  .lab-card h3 {
+    font-size: 25px;
+  }
+
+  .not-found-hero {
+    min-height: 760px;
+    padding-top: 168px;
+    padding-bottom: 70px;
   }
 }
 
@@ -164,7 +257,7 @@
     position: relative;
     top: auto;
     left: auto;
-    width: 100%;
+    width: 50%;
     padding-right: 0;
     padding-left: 0;
   }
@@ -239,5 +332,148 @@
   .contacts {
     margin-left: 0;
     padding-left: 24px;
+  }
+
+  .page-hero {
+    padding-top: 126px;
+    padding-bottom: 42px;
+  }
+
+  .page-hero__grid,
+  .event-feature {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .page-hero h1 {
+    margin-bottom: 24px;
+  }
+
+  .page-hero__lead {
+    font-size: 17px;
+  }
+
+  .page-note-section,
+  .collection--page,
+  .principles,
+  .event-feature-section,
+  .posters,
+  .interactive-lab {
+    padding-top: 32px;
+    padding-bottom: 36px;
+  }
+
+  .note-panel {
+    min-height: 0;
+    padding: 28px 20px;
+  }
+
+  .note-panel__mark {
+    margin-bottom: 12px;
+    font-size: 46px;
+  }
+
+  .note-panel p {
+    font-size: 19px;
+  }
+
+  .section-heading--stacked,
+  .principles h2,
+  .posters h2,
+  .interactive-lab h2 {
+    margin-bottom: 28px;
+  }
+
+  .toy-grid--catalog,
+  .principles__grid,
+  .poster-grid,
+  .lab-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-card__image {
+    height: 250px;
+  }
+
+  .principle-card {
+    grid-template-columns: 82px minmax(0, 1fr);
+    min-height: 0;
+    padding: 20px;
+  }
+
+  .principle-card img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .event-feature {
+    padding: 28px 20px;
+  }
+
+  .event-feature h2 {
+    margin-bottom: 24px;
+    font-size: 31px;
+  }
+
+  .lab-card h3 {
+    font-size: 25px;
+  }
+
+  .not-found-hero {
+    min-height: 0;
+    padding-top: 122px;
+    padding-bottom: 48px;
+  }
+
+  .not-found-hero__code {
+    font-size: 118px;
+  }
+
+  .not-found-hero h1 {
+    font-size: 40px;
+    line-height: 1.15;
+  }
+
+  .not-found-hero__content p:not(.not-found-hero__code) {
+    font-size: 17px;
+  }
+
+  .not-found-hero__actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .not-found-hero__toy {
+    position: static;
+    width: 220px;
+    margin-top: 34px;
+    margin-left: auto;
+  }
+
+  .request-modal {
+    align-items: flex-start;
+    overflow-y: auto;
+    padding: 18px;
+  }
+
+  .request-card {
+    padding: 38px 24px 28px;
+  }
+
+  .request-card h2 {
+    font-size: 36px;
+  }
+
+  .request-card__row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 580px) {
+  .hero__content {
+    width: 100%;
   }
 }

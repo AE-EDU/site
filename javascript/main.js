@@ -162,4 +162,43 @@ document.addEventListener("DOMContentLoaded", function () {
     showSlide(0, false);
     restartSlider();
   }
+
+  const requestModal = document.querySelector(".request-modal");
+  const requestButtons = document.querySelectorAll("[data-request-open]");
+  const requestCloseButtons = document.querySelectorAll("[data-request-close]");
+
+  if (requestModal && requestButtons.length) {
+    const firstRequestInput = requestModal.querySelector("input");
+
+    function openRequestModal() {
+      requestModal.classList.add("is-open");
+      requestModal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("has-modal");
+
+      if (firstRequestInput) {
+        firstRequestInput.focus();
+      }
+    }
+
+    function closeRequestModal() {
+      requestModal.classList.remove("is-open");
+      requestModal.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("has-modal");
+    }
+
+    requestButtons.forEach(function (button) {
+      button.addEventListener("click", openRequestModal);
+    });
+
+    requestCloseButtons.forEach(function (button) {
+      button.addEventListener("click", closeRequestModal);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && requestModal.classList.contains("is-open")) {
+        closeRequestModal();
+      }
+    });
+  }
+
 });

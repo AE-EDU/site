@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ларец деревянных игрушек - Ладица</title>
+    <meta
+      name="description"
+      content="Ларец Ладицы: деревянные игрушки ручной работы, которые можно катить, качать и продолжать в собственной истории."
+    />
+    <link
+      rel="icon"
+      href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="%23f6efe6"/><path d="M8 23V8h4v11h8v4H8z" fill="%23d5794f"/></svg>'
+    />
+    <link rel="stylesheet" href="./stylesheets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="./index.html" aria-label="Ладица, на главную">ЛАДИЦА</a>
+
+      <nav class="main-menu" aria-label="Основная навигация">
+        <a class="main-menu__link is-active" href="./shop.html">Ларец</a>
+        <a class="main-menu__link" href="./events.html">События</a>
+        <a class="main-menu__link" href="./about.html">О мастерской</a>
+        <a class="main-menu__link" href="./index.html#book">Книга</a>
+      </nav>
+
+      <a class="cart-link" href="./shop.html" aria-label="Перейти в корзину">
+        <svg width="31" height="36" viewBox="0 0 31 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M9.2 8.6C9.2 4.7 11.7 2 15.4 2C19.1 2 21.6 4.7 21.6 8.6" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
+          <path d="M3.4 11.4H27.5L25.7 32.5H5.2L3.4 11.4Z" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" />
+          <path d="M11.5 16.8V27.3M19.3 16.8V27.3" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="mobile-menu" aria-label="Мобильная навигация">
+        <a class="main-menu__link" href="./index.html">Главная</a>
+        <a class="main-menu__link is-active" href="./shop.html">Ларец</a>
+        <a class="main-menu__link" href="./events.html">События</a>
+        <a class="main-menu__link" href="./about.html">О мастерской</a>
+        <a class="main-menu__link" href="./index.html#book">Книга</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero section" aria-labelledby="shop-title">
+        <div class="section__inner page-hero__grid">
+          <div class="page-hero__content">
+            <h1 id="shop-title">Ларец деревянных игрушек</h1>
+            <p class="page-hero__lead">
+              Здесь живут игрушки, которые можно катить, качать
+              и продолжать в собственной истории.
+            </p>
+          </div>
+
+          <figure class="page-hero__image">
+            <img src="./images/Image group animals.png" alt="Коллекция деревянных игрушек Ладица" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section page-note-section" aria-label="Принцип игрушки">
+        <div class="section__inner">
+          <div class="note-panel">
+            <span class="note-panel__mark" aria-hidden="true">*</span>
+            <p>
+              Игрушка не задает готовый сюжет -<br />
+              она приглашает ребенка придумать его самому.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="collection collection--page section" aria-labelledby="collection-title">
+        <div class="section__inner">
+          <div class="section-heading section-heading--stacked">
+            <h2 id="collection-title">Соберите свой ларец</h2>
+            <p>Выберите героя, который поедет домой первым</p>
+          </div>
+
+          <div class="toy-grid toy-grid--catalog">
+            <article class="toy-card product-card">
+              <div class="toy-card__image product-card__image">
+                <img src="./images/elephant.png" alt="Деревянный слон на колесиках" />
+              </div>
+              <h3>Слоня</h3>
+              <p>Мягкая форма<br />Светлое дерево</p>
+              <button class="text-link" type="button" data-request-open>выбрать <span>&rarr;</span></button>
+            </article>
+
+            <article class="toy-card product-card">
+              <div class="toy-card__image product-card__image">
+                <img src="./images/fox.png" alt="Деревянная лиса на колесиках" />
+              </div>
+              <h3>Лися</h3>
+              <p>Игрушка на колесиках<br />Дуб и береза</p>
+              <button class="text-link" type="button" data-request-open>выбрать <span>&rarr;</span></button>
+            </article>
+
+            <article class="toy-card product-card">
+              <div class="toy-card__image product-card__image">
+                <img src="./images/horse.png" alt="Деревянная лошадка-качалка" />
+              </div>
+              <h3>Лоша</h3>
+              <p>Верный друг<br />Для больших историй</p>
+              <button class="text-link" type="button" data-request-open>выбрать <span>&rarr;</span></button>
+            </article>
+
+            <article class="toy-card product-card">
+              <div class="toy-card__image product-card__image">
+                <img src="./images/crocodile.png" alt="Деревянный крокодил на колесиках" />
+              </div>
+              <h3>Крок</h3>
+              <p>Улыбчивый попутчик<br />Для путешествий</p>
+              <button class="text-link" type="button" data-request-open>выбрать <span>&rarr;</span></button>
+            </article>
+
+            <article class="toy-card product-card">
+              <div class="toy-card__image product-card__image">
+                <img src="./images/whale.png" alt="Деревянный кит" />
+              </div>
+              <h3>Китя</h3>
+              <p>Спокойный герой<br />Для плаваний по комнате</p>
+              <button class="text-link" type="button" data-request-open>выбрать <span>&rarr;</span></button>
+            </article>
+
+            <article class="toy-card product-card">
+              <div class="toy-card__image product-card__image">
+                <img src="./images/caterpillar.png" alt="Деревянная гусеница на колесиках" />
+              </div>
+              <h3>Гуся</h3>
+              <p>На колесиках<br />Любит движение и игру</p>
+              <button class="text-link" type="button" data-request-open>выбрать <span>&rarr;</span></button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="subscription section" aria-labelledby="subscription-title">
+        <div class="section__inner subscription__grid">
+          <div>
+            <h2 id="subscription-title">Присоединяйтесь к нашей мастерской</h2>
+            <form class="subscription-form" action="#" method="post">
+              <label class="visually-hidden" for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="Ваш e - mail" required />
+              <button class="button button--primary subscription-form__button" type="submit" aria-label="Подписаться">
+                &rarr;
+              </button>
+            </form>
+          </div>
+
+          <div class="contacts">
+            <p class="contacts__logo">ЛАДИЦА</p>
+            <a class="contacts__demo-link" href="./404.html">Контакты</a>
+            <a href="mailto:hello@laditsa.ru">hello@laditsa.ru</a>
+            <a href="tel:+7916234567">+7 916 23-45-67</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="request-modal" aria-hidden="true">
+      <div class="request-modal__overlay" data-request-close></div>
+      <form class="request-card" action="#" method="post" role="dialog" aria-modal="true" aria-labelledby="request-title">
+        <button class="request-card__close" type="button" aria-label="Закрыть заявку" data-request-close>&times;</button>
+        <h2 id="request-title">Оставить заявку</h2>
+        <p>Выберите героя и оставьте контакты.</p>
+
+        <label for="request-name">Ваше имя</label>
+        <input id="request-name" name="name" type="text" placeholder="Например, Анна" required />
+
+        <label for="request-phone">Телефон</label>
+        <input id="request-phone" name="phone" type="tel" placeholder="+7 000 000-00-00" required />
+
+        <label for="request-email">E-mail</label>
+        <input id="request-email" name="email" type="email" placeholder="name@mail.ru" required />
+
+        <div class="request-card__row">
+          <button class="button button--primary" type="submit">заявка <span>&rarr;</span></button>
+          <label class="request-card__agree">
+            <span>Согласие на<br />обработку данных</span>
+            <input type="checkbox" name="agreement" checked required />
+          </label>
+        </div>
+      </form>
+    </div>
+
+    <script src="./javascript/main.js"></script>
+  </body>
+</html>
