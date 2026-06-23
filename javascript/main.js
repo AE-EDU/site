@@ -201,4 +201,23 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  const postersButton = document.querySelector("[data-posters-toggle]");
+  const extraPosters = document.querySelectorAll("[data-poster-extra]");
+
+  if (postersButton && extraPosters.length) {
+    postersButton.addEventListener("click", function () {
+      const isExpanded = postersButton.getAttribute("aria-expanded") === "true";
+
+      extraPosters.forEach(function (poster) {
+        poster.hidden = isExpanded;
+      });
+
+      postersButton.setAttribute("aria-expanded", isExpanded ? "false" : "true");
+
+      if (postersButton.childNodes[0]) {
+        postersButton.childNodes[0].nodeValue = isExpanded ? "показать еще " : "показать меньше ";
+      }
+    });
+  }
+
 });

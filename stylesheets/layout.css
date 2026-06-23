@@ -801,6 +801,10 @@ h3 {
   border-radius: 30px;
 }
 
+.poster-grid__extra[hidden] {
+  display: none;
+}
+
 .interactive-lab {
   padding-top: 0;
   padding-bottom: 126px;
