@@ -95,7 +95,7 @@ body {
   position: relative;
   height: 824px;
   background-color: #ead9c5;
-  background-image: url("../images/background main.png");
+  background-image: url("../images/background main.webp");
   background-repeat: no-repeat;
   background-position: center bottom;
   overflow: hidden;
@@ -850,7 +850,7 @@ h3 {
   padding-top: 214px;
   padding-bottom: 90px;
   background-color: #f5e8d8;
-  background-image: url("../images/background 404.png");
+  background-image: url("../images/background 404.webp");
   background-repeat: no-repeat;
   background-position: center top;
   background-size: 1440px 958px;
